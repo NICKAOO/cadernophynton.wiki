@@ -1,1 +1,7 @@
-Esse é o meu caderno de código de phyton
+# caderno phyton
+
+
+Este é um exemplo de código phyton:
+
+
+'print ("Olá Mundo")'
