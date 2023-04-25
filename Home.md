@@ -1,8 +1,8 @@
-aula 1 (19/04/23)
+## aula 1 (19/04/23)
 aprendendo a usar o código 'print (''olá mundo'')
 olá mundo
 
-Aula 2 (24/04/23)
+## Aula 2 (24/04/23)
 consulta de python pelo "CMD" usando o código
 
 'python --version
