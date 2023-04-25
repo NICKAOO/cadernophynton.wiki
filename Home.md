@@ -10,7 +10,7 @@ mostrando assim a versão mais recente do programa
 Python 3.11.3 (tags/v3.11.3:f3909b8, Apr  4 2023, 23:49:59) [MSC v.1934 64 bit (AMD64)] on win32
 Type "help", "copyright", "credits" or "license" for more information.
 
-aula 3 (24/04/23)
+## aula 3 (24/04/23)
 aprendendo novas formulas!
 dessa vez usando o código
 
@@ -22,7 +22,7 @@ result = x*y
 
 print("resultado: ", result)
 
-aula 4 (24/04/23)
+## aula 4 (24/04/23)
 usando nossos códigos vamos começar a visualizar pelo "CMD"
 
 dir
@@ -43,7 +43,7 @@ digite outro número 20
 
 resultado:25.
 
-Aula 5 (25/04/23)
+## Aula 5 (25/04/23)
 usando o cmd novamente pórem com outro código
 
 dir
@@ -64,7 +64,7 @@ digite outro número 20
 
 Resultado 100
 
-aula 6 (25/04/23)
+## aula 6 (25/04/23)
 apresentando um novo código
 
 dir
