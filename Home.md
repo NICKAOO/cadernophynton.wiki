@@ -64,7 +64,7 @@ digite outro número 20
 
 Resultado 100
 
-## aula 4 (25/04/23)
+## aula 3.2 (25/04/23)
 apresentando um novo código
 
 dir
