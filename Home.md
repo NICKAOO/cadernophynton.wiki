@@ -2,7 +2,7 @@
 aprendendo a usar o código 'print (''olá mundo'')
 olá mundo
 
-## Aula 1.2 (24/04/23)
+## Aula 1.1 (24/04/23)
 consulta de python pelo "CMD" usando o código
 
 'python --version
