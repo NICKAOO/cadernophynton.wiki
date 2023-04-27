@@ -42,10 +42,10 @@ digite um número 5
 
 digite outro número 20
 
-resultado:25.
+resultado: 25.
 
 ## Aula 3.1 (25/04/23)
-usando o cmd novamente pórem com outro código
+usando o CMD novamente porém com outro código
 
 dir
 
@@ -85,7 +85,7 @@ idade = int(input("cadê sua idade bro?: "))
 if(idade>=18):
     print("parabéns ja pode ser preso." )
 else:
-    print("sua hora vai chegar. ").
+    print("Muito novo, espere mais. ").
 
 
 
