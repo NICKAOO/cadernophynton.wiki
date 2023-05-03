@@ -87,6 +87,8 @@ if(idade>=18):
 else:
     print("Muito novo, espere mais. ").
 
+
+
 ##aula 4 RENPY:
 
 Questões:
